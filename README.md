@@ -60,14 +60,14 @@ Sales/Service Cloud configuration: Email-to-Case/Web-to-Case, page layouts by pr
 
 ### Pinned Portfolio Repos
 
-All code below is **sanitized portfolio code** — patterns rebuilt with synthetic data for demonstration. No client code, org data, or proprietary configuration is published.
+Code below uses sample data and generic field names so it runs in any org.
 
 | Repo | What it shows | Link |
 |---|---|---|
 | apex-integration-patterns | Queueable clone, Batch merge + staging, Named Credential callout + mock, Platform Events, secure/bulk-safe SOQL | [View repo](https://github.com/abhikoduru1134-web/apex-integration-patterns) |
 | lwc-components | Duplicate detector, LDS record banner, CPQ Quote metrics LWCs + Apex services | [View repo](https://github.com/abhikoduru1134-web/lwc-components) |
 | agentforce-actions | Stale-opportunity Agentforce action (Apex invocable + Flow design, guardrails, tests) | [View repo](https://github.com/abhikoduru1134-web/agentforce-actions) |
-| cpq-pricing-engine | Apex pricing calculator (sites × visits × duration → quote lines) + tests + synthetic sample data | [View repo](https://github.com/abhikoduru1134-web/cpq-pricing-engine) |
+| cpq-pricing-engine | Apex pricing calculator (sites × visits × duration → quote lines) + tests + sample data | [View repo](https://github.com/abhikoduru1134-web/cpq-pricing-engine) |
 | data-360-patterns | Data streams, transformations, identity resolution, calculated insights, zero-copy federation — docs + sample queries | [View repo](https://github.com/abhikoduru1134-web/data-360-patterns) |
 | flow-migration-patterns | Workflow/Process Builder → Flow before/after examples + migration documentation template | [View repo](https://github.com/abhikoduru1134-web/flow-migration-patterns) |
 
