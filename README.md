@@ -2,6 +2,13 @@
 <h3 align="center">Senior Salesforce Developer | Apex, LWC, Flow, Agentforce, Data 360, CPQ</h3>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?logo=salesforce&logoColor=white" alt="Salesforce" />
+  <img src="https://img.shields.io/badge/Apex-0176D3" alt="Apex" />
+  <img src="https://img.shields.io/badge/LWC-0176D3" alt="LWC" />
+  <img src="https://img.shields.io/badge/Agentforce-0176D3" alt="Agentforce" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/abhi-tej-904338214">LinkedIn</a> ·
   <a href="mailto:abhi.koduru1134@gmail.com">Email</a> ·
   <a href="https://www.salesforce.com/trailblazer/akoduru5">Trailblazer Profile</a>
@@ -58,7 +65,7 @@ Service Cloud, Marketing Cloud, and Commerce Cloud integrations for telecom supp
 **Salesforce Administrator — CIORA, Hyderabad, India** · *August 2016 – July 2017*
 Sales/Service Cloud configuration: Email-to-Case/Web-to-Case, page layouts by profile, workflow/Process Builder automation, approval processes, role hierarchy and sharing.
 
-### Pinned Portfolio Repos
+### Selected Repos
 
 Code below uses sample data and generic field names so it runs in any org.
 
